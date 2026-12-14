@@ -6,4 +6,4 @@
 4. تحت "Build and deployment"، اختار Source: "Deploy from a branch"، والفرع (Branch): main، والمجلد: / (root). دوس Save.
 5. استنى دقيقة أو اتنين، هيظهرلك رابط فوق شكله:
    https://USERNAME.github.io/REPO-NAME/
-6. افتح الرابط ده من متصفح التليفزيون.
+6. افتح الرابط ده من متصفح التليفزيون .
